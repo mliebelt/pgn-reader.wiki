@@ -3,4 +3,4 @@ The wiki of `pgn-reader` is mostly used to document not so easy to understand be
 So possible content could be:
 
 * [Current behavior of the reader](Current-Design-of--pgn‐reader): public API, internal working, ...
-* Future (functional) API 
+* [Future (functional) API](Functional-API): the goals with the new API, how it is setup, what to implement
