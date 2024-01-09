@@ -24,3 +24,13 @@ So the new separated interfaces should be:
 * ViewApi: Explicit interface to the view functionality of the reader. Very minimal, mostly using existing state, and navigating through it.
 * EditApi: More elaborate API, with much more freedom, that allows to change everything inside a pgn game.
 * GameState: Used by both ViewApi and EditApi, to isolate the state of the game from the result of the functionality.
+
+## Example Pseudo Code
+
+Here is an example (not working yet), that will be possible in the future.
+
+```Typescript
+import { read, view, ViewApi } from '...'
+let player:ViewApi = view(read('<PGN STRING>'), {...})
+player.makeMove('e4')
+...```
